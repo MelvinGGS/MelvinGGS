@@ -1,6 +1,6 @@
 user: MelvinGGS
 
-show: [summary, languages, contributions, weekly, streaks, about]
+show: [about, summary, languages, streaks]
 
 look:
   style: classic
@@ -8,17 +8,18 @@ look:
   background: none
 
 cards:
-  summary:
-    ring: github
-  streaks:
-    title: Streaks
   about:
-    title: Contact & Info
+    title: About
     headline: Melvin García
     lines:
-      - Developer & Student
+      - Backend & Infrastructure · Systems @ USAC
     facts:
-      Email: Melvinggs16@gmail.com
-      Instagram: melvin.ggs
-      GitLab: MelvinGGS
-      Google Dev: MelvinGGS
+      Focus: Distributed Systems · Linux · Cloud
+      Stack: Go · Java · C# · Kubernetes · GCP
+      From: Guatemala
+  summary:
+    ring: github
+  languages:
+    hide: [Pascal]
+  streaks:
+    title: Streaks
